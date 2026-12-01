@@ -4,6 +4,7 @@ Feel free to visit my [personal website](https://franlou.co)
 
 ### I'm currently
 - COO/CMO & Co-Founder @ [AMPLEAR](https://www.amplear.com)
+- Advisor @ [SUPERSTABLES](https://www.superstables.com)
 - Advisor & Co-Founder @ [Coompass](https://www.coompass.org/)
 - Partner @ [Broadpath](https://broadpath.dev)
 
