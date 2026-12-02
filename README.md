@@ -1,71 +1,52 @@
+# Hey, I’m Francisco 👋
+A crossover of product, growth, and tech. Building and shipping ideas. I build products, test ideas, and document what I learn.<br>
+Feel free to visit my [personal website](https://franlou.co)
 
-# Hey, I'm Francisco 👋
+### I'm currently
+- COO/CMO & Co-Founder @ [AMPLEAR](https://www.amplear.com)
+- Advisor @ https://github.com/superstables/superstables
+- Advisor & Co-Founder @ [Coompass](https://www.coompass.org/)
+- Partner @ [Broadpath](https://broadpath.dev)
 
-I'm a **Marketing, Growth & Operations Executive** based in Portugal, with a background in marketing leadership, go-to-market strategy, business operations, entrepreneurship and digital product development.
-
-I work at the intersection of strategy, technology and execution. I build products, test ideas, develop frameworks and document what I learn along the way.
-
-🌐 **[franlou.co](https://franlou.co/)**  
-💼 [LinkedIn](https://www.linkedin.com/in/franlouco/)  
-𝕏 [X / Twitter](https://x.com/franagl)
-
-## Current work
-
-- COO, Growth & Marketing at [AMPLEAR](https://amplear.com/)
-- Advisor at [Superstables](https://github.com/superstables/superstables)
-- Advisor & Co-Founder at [Coompass](https://www.coompass.org/)
-- Founder & Builder of [Useless Ads](https://uselessads.site/)
-
-## Selected professional experience
-
-| Organisation | Role |
-|---|---|
-| IBC Group | Web3 Marketing & Growth Manager |
-| Builders Camp | Founding Mentor |
-| Predik | Advisor |
-| Lympid | Web3 Marketing Consultant |
-| Polkamarkets | CMO & Co-Founder |
-| Polkastarter | Business Development & Research |
-| BEPRO Network | Head of Sales & Partnerships |
-| Würth Portugal | Digital Marketing & E-Business Manager |
-
-More about my professional experience on [LinkedIn](https://www.linkedin.com/in/franlouco/) and my [personal website](https://franlou.co/).
-
-## What I work on
-
-- Marketing and growth strategy
-- Go-to-market and commercial execution
-- Business operations and executive leadership
-- Product strategy and development
-- Entrepreneurship and independent software products
-- AI, Web3 and emerging technologies
-
-## Selected projects
-
-### Personal website
-
-My professional portfolio, case studies, original articles, strategic frameworks and interactive tools.
-
-[Visit website](https://franlou.co/) · [Repository](https://github.com/franlouc0/franlouco-website)
-
-### Useless Ads
-
-An independent advertising platform exploring product development, positioning, subscription monetisation and digital distribution.
-
-[Visit product](https://uselessads.site/) · [Read the case study](https://franlou.co/work/i-built-an-advertising-platform-that-promises-nothing)
-
-## Selected writing
-
-- [Why Most Startup Growth Strategies Fail at Execution](https://franlou.co/articles/why-most-startup-growth-strategies-fail-at-execution)
-- [From CMO to COO: Connecting Strategy With Business Execution](https://franlou.co/articles/from-cmo-to-coo-connecting-strategy-with-business-execution)
-
-## What you'll find here
-
-| Business & Strategy | Product & Technology |
-|---|---|
-| Growth frameworks | Independent products |
-| Go-to-market experiments | MVPs and prototypes |
-| Operational systems | AI-assisted development |
-| Business model experiments | Software and technical notes |
-
-Always building, learning and testing new ideas.
+### Past experiences
+- Web3 Marketing & Growth Manager @ [IBC Group](https://www.ibcgroup.io/)
+- Founding Mentor @ [Builders Camp](https://www.builderscamp.com/)
+- Advisor @ [Predik](https://predik.io/)
+- Web3 Marketing Consultant @ [Lympid](https://www.lympid.io/), [Cosmos Health](https://www.cosmoshealthinc.com/), [SIXR Cricket](https://sixrcricket.com/), [LitVM](https://www.litvm.com/), [REalloys](https://realloys.com/), [SurgeKIT](https://surgekit.io/), and [SendFeedback](https://www.sendfeedback.ai/) (2024/2026)
+- CMO & Co-Founder @ https://github.com/polkamarkets (2020/23)
+- Business Development & Research @ https://github.com/polkastarter (2020/21)
+- Head of Sales & Partnerships @ https://github.com/bepronetwork (2020/2021)
+- Digital Marketing & E-Business Manager @ [Würth Portugal](https://www.wurth.pt/) (2016/2020)
+- and more on [LinkedIn](https://www.linkedin.com/in/franlouco/)
+<br>
+<table>
+  <tr>
+    <th width="33%">What I do</th>
+    <th width="37%">Current focus</th>
+    <th width="30%">What you’ll find here</th>
+  </tr>
+  <tr>
+    <td>
+      <ul>
+        <li>Product and growth</li>
+        <li>Web3 when it makes sense</li>
+        <li>Experiments, MVPs, prototypes</li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>Building and iterating in public</li>
+        <li>Mixing tech, marketing, and systems</li>
+        <li>Turning ideas into shipped things</li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>Small projects</li>
+        <li>Proofs of concept</li>
+        <li>Side experiments</li>
+        <li>Notes worth keeping</li>
+      </ul>
+    </td>
+  </tr>
+</table>
